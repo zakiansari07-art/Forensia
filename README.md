@@ -22,7 +22,7 @@ Forensia addresses this by combining:
 
 ## Application
 
-![Forensia Interface](assets/ui.png)
+![Forensia Interface](assets/forensia-ui.png)
 
 ![Forensia Provenance Analysis](assets/findings_provenance.png)
 
