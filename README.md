@@ -8,14 +8,6 @@ AI-generated images are increasingly difficult to distinguish from authentic pho
 
 It combines multiple evidence sources into a structured analysis and uses an LLM to explain the findings in a human-readable report.
 
-> Forensia provides an evidence-based assessment, not definitive proof of an image's authenticity or origin.
-
-<p align="center">
-  <a href="https://weesil.com/"><strong>Live Demo</strong></a> |
-  <a href="https://youtu.be/6vA5Qyj-kzg"><strong>Demo Video</strong></a>
-</p>
-
----
 
 ## The Problem and Approach
 
@@ -32,9 +24,9 @@ Forensia addresses this by combining:
 
 ![Forensia Interface](assets/ui.png)
 
-![Forensia Analysis Report](assets/report.png)
+![Forensia Provenance Analysis](assets/findings_provenance.png)
 
-![Watch the demo](https://youtu.be/6vA5Qyj-kzg)
+![Forensia Digital Analysis](assets/forensics.png)
 
 ---
 
@@ -126,7 +118,7 @@ LangGraph coordinates the analysis workflow, while the classifier, forensic anal
 ## Technology Stack
 
 | Area | Technologies |
-|---|---|
+| --- | --- |
 | Language | Python |
 | Machine Learning | PyTorch, ResNet18 |
 | Image Analysis | OpenCV, Pillow, NumPy |
